@@ -1,6 +1,6 @@
 /**
  * Facts and photos come from halfm.sa (December 2026). Photos are read from
- * their own server (see vite.config.ts), not copied here: get permission and local files before publishing.
+ * their own server (see vite.config.ts and vercel.json), not copied here. They belong to Half Million.
  */
 const MEDIA = 'https://halfm-cms-media-frankfurt.s3.eu-central-1.amazonaws.com/';
 const photo = (path: string, width: 828 | 1200 | 1920 = 1200) =>

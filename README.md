@@ -24,9 +24,9 @@ npm run dev
 
 ## Photos
 
-No photos are stored in this repository. In development, the Vite server loads them from their original sources, so they do not appear on a static deployment:
+No photos are stored in this repository. They are loaded from their original sources, through the Vite proxy in development and the rewrites in `vercel.json` on the live demo:
 
 - Product, place and app photos, and the logo, belong to Half Million (halfm.sa).
 - The cream coffee picture in the hero is AI-generated artwork from an earlier Lovable draft, not a real product photo.
 
-Publishing the page needs the brand's permission and local copies of the photos.
+If a rights holder asks, the photos will be removed. The live demo asks search engines not to index it.

@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 // halfm.sa's photos pass through this dev server, resized by their own image service.
-// Local preview only: a published site needs its own (licensed) copies.
+// The live demo does the same through vercel.json: keep the two in step.
 const proxy = {
   '/photo': { target: 'https://www.halfm.sa', changeOrigin: true, rewrite: (p: string) => p.replace('/photo', '/_next/image') },
   '/media': { target: 'https://halfm-cms-media-frankfurt.s3.eu-central-1.amazonaws.com', changeOrigin: true, rewrite: (p: string) => p.replace('/media', '') },

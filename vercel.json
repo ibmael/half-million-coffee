@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/photo", "destination": "https://www.halfm.sa/_next/image" },
+    { "source": "/media/:path*", "destination": "https://halfm-cms-media-frankfurt.s3.eu-central-1.amazonaws.com/:path*" },
+    { "source": "/art/:path*", "destination": "https://half-million-coffee-story.lovable.app/__l5e/assets-v1/a921b387-1995-441a-9e13-fe9430064c59/:path*" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+  ]
+}
