@@ -14,7 +14,7 @@ export function Places() {
         {PLACES.map((p, i) => (
           <button type="button" className="place" key={p.id} aria-pressed={i === open}
             onClick={() => setOpen(i)} onFocus={() => setOpen(i)} onPointerEnter={(e) => { if (e.pointerType === 'mouse') setOpen(i); }}>
-            <img src={p.photo} alt="" loading="lazy" />
+            <img src={p.photo} alt="" />
             <span className="place-text"><b>{p.name}</b><span>{p.line}</span></span>
           </button>
         ))}
