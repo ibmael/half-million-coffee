@@ -17,6 +17,7 @@ export function App() {
 
   return (
     <div className="page" ref={root} style={{ '--accent': DRINKS[drink].accent } as CSSProperties}>
+      <p className="notice">تصميم تجريبي شخصي، وليس الموقع الرسمي لهاف مليون. <a href="https://www.halfm.sa/ar-SA">الموقع الرسمي</a></p>
       <header className="bar">
         <a href="#top"><img src={LOGO} alt="هاف مليون" /></a>
         <nav aria-label="أقسام الصفحة">
@@ -40,6 +41,7 @@ export function App() {
       <footer className="foot">
         <img src={LOGO} alt="" />
         <p><a href="tel:+966920016232" dir="ltr">9200 16232</a><a href="mailto:customercare@halfm.sa">customercare@halfm.sa</a><a href={LINKS.branches}>كل الفروع</a></p>
+        <small>هذه الصفحة تمرين تصميم غير رسمي، ولا علاقة لها بشركة هاف مليون. الاسم والشعار وصور المنتجات والأماكن ملك لأصحابها.</small>
       </footer>
     </div>
   );
